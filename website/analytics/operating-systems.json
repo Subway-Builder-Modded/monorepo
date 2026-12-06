@@ -1,0 +1,65 @@
+[
+  {
+    "operatingSystem": "Unknown",
+    "visits": {
+      "1d": 3,
+      "7d": 171,
+      "30d": 1150,
+      "all": 20240
+    }
+  },
+  {
+    "operatingSystem": "Windows",
+    "visits": {
+      "1d": 0,
+      "7d": 32,
+      "30d": 269,
+      "all": 12547
+    }
+  },
+  {
+    "operatingSystem": "MacOSX",
+    "visits": {
+      "1d": 1,
+      "7d": 29,
+      "30d": 143,
+      "all": 7439
+    }
+  },
+  {
+    "operatingSystem": "Android",
+    "visits": {
+      "1d": 0,
+      "7d": 53,
+      "30d": 288,
+      "all": 6603
+    }
+  },
+  {
+    "operatingSystem": "iOS",
+    "visits": {
+      "1d": 0,
+      "7d": 8,
+      "30d": 66,
+      "all": 2865
+    }
+  },
+  {
+    "operatingSystem": "Linux",
+    "visits": {
+      "1d": 0,
+      "7d": 3,
+      "30d": 30,
+      "all": 1111
+    }
+  },
+  {
+    "operatingSystem": "ChromeOS",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 12,
+      "all": 73
+    }
+  }
+]
