@@ -1,0 +1,227 @@
+[
+  {
+    "browser": "Unknown",
+    "visits": {
+      "1d": 36,
+      "7d": 243,
+      "30d": 1053,
+      "all": 17712
+    }
+  },
+  {
+    "browser": "Chrome",
+    "visits": {
+      "1d": 6,
+      "7d": 78,
+      "30d": 278,
+      "all": 12942
+    }
+  },
+  {
+    "browser": "GoogleBot",
+    "visits": {
+      "1d": 11,
+      "7d": 76,
+      "30d": 293,
+      "all": 5196
+    }
+  },
+  {
+    "browser": "Firefox",
+    "visits": {
+      "1d": 7,
+      "7d": 19,
+      "30d": 57,
+      "all": 3265
+    }
+  },
+  {
+    "browser": "Safari",
+    "visits": {
+      "1d": 2,
+      "7d": 10,
+      "30d": 64,
+      "all": 2563
+    }
+  },
+  {
+    "browser": "MobileSafari",
+    "visits": {
+      "1d": 8,
+      "7d": 16,
+      "30d": 43,
+      "all": 2488
+    }
+  },
+  {
+    "browser": "BingBot",
+    "visits": {
+      "1d": 7,
+      "7d": 15,
+      "30d": 124,
+      "all": 2457
+    }
+  },
+  {
+    "browser": "ChromeMobile",
+    "visits": {
+      "1d": 4,
+      "7d": 18,
+      "30d": 49,
+      "all": 1714
+    }
+  },
+  {
+    "browser": "Edge",
+    "visits": {
+      "1d": 1,
+      "7d": 6,
+      "30d": 25,
+      "all": 1603
+    }
+  },
+  {
+    "browser": "Opera",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 11,
+      "all": 903
+    }
+  },
+  {
+    "browser": "YandexBot",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 377
+    }
+  },
+  {
+    "browser": "AppleBot",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 3,
+      "all": 188
+    }
+  },
+  {
+    "browser": "ChromeMobileWebview",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 100
+    }
+  },
+  {
+    "browser": "SamsungInternet",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 78
+    }
+  },
+  {
+    "browser": "ChromeHeadless",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 46
+    }
+  },
+  {
+    "browser": "Curl",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 46
+    }
+  },
+  {
+    "browser": "ChromeDerivative",
+    "visits": {
+      "1d": 1,
+      "7d": 1,
+      "30d": 2,
+      "all": 39
+    }
+  },
+  {
+    "browser": "MobileSafariWebview",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 34
+    }
+  },
+  {
+    "browser": "FirefoxMobile",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 32
+    }
+  },
+  {
+    "browser": "TwitterBot",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 1,
+      "all": 18
+    }
+  },
+  {
+    "browser": "OperaMobile",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 1,
+      "all": 13
+    }
+  },
+  {
+    "browser": "IE",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 3
+    }
+  },
+  {
+    "browser": "Chromium",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 2
+    }
+  },
+  {
+    "browser": "UCBrowserMobile",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 2
+    }
+  },
+  {
+    "browser": "Yandex",
+    "visits": {
+      "1d": 0,
+      "7d": 0,
+      "30d": 0,
+      "all": 1
+    }
+  }
+]
