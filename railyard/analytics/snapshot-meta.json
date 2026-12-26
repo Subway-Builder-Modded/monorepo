@@ -1,0 +1,13 @@
+{
+  "sourceRepo": "Subway-Builder-Modded/registry",
+  "sourceRef": "main",
+  "commitSha": "71da045a7e1de1a74268fd87d9f2c63e93f67711",
+  "mapDataSourceRef": "map-data",
+  "mapDataCommitSha": "db852da73d9f9cd162f15071018c48e68a41bc01",
+  "fetchedAt": "2026-12-26T17:30:56.783Z",
+  "files": [
+    "public/railyard/analytics/railyard_app_by_day.csv",
+    "public/railyard/analytics/railyard_app_downloads_history.json",
+    "public/railyard/analytics/railyard_app_downloads.json"
+  ]
+}
